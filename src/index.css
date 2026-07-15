@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Outfit', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  
+  --color-brand-blue: #1F4E79;
+  --color-brand-blue-hover: #163C5F;
+  --color-accent-green: #27AE60;
+  --color-alert-red: #E74C3C;
+  --color-warning-amber: #F39C12;
+  
+  --color-bg-base: var(--bg-base);
+  --color-bg-surface: var(--bg-surface);
+  --color-border-base: var(--border-base);
+  --color-text-base: var(--text-base);
+  --color-text-muted: var(--text-muted);
+  --color-text-bright: var(--text-bright);
+  --color-widget-header: var(--widget-header);
+}
+
+:root, [data-theme="light"] {
+  --bg-base: #F8FAFC;
+  --bg-surface: #FFFFFF;
+  --border-base: #E2E8F0;
+  --text-base: #1E293B;
+  --text-muted: #64748B;
+  --text-bright: #0F172A;
+  --widget-header: #F1F5F9;
+}
+
+[data-theme="dark"] {
+  --bg-base: #0B0F19;
+  --bg-surface: #131A2C;
+  --border-base: #1E293B;
+  --text-base: #94A3B8;
+  --text-muted: #64748B;
+  --text-bright: #F1F5F9;
+  --widget-header: #1E293B;
+}
+
+[data-theme="high-contrast"] {
+  --bg-base: #000000;
+  --bg-surface: #000000;
+  --border-base: #FFFF00;
+  --text-base: #FFFFFF;
+  --text-muted: #CCCCCC;
+  --text-bright: #FFFF00;
+  --widget-header: #111111;
+}
+
+@layer base {
+  body {
+    @apply bg-bg-base text-text-base antialiased font-sans transition-colors duration-200;
+  }
+}

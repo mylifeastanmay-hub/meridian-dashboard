@@ -1,0 +1,12 @@
+export { W01PieChart } from './W01PieChart';
+export { W02LineChart } from './W02LineChart';
+export { W03HeatMap } from './W03HeatMap';
+export { W04HoldingsTable } from './W04HoldingsTable';
+export { W05NewsFeed } from './W05NewsFeed';
+export { W06AlertPanel } from './W06AlertPanel';
+export { W07VaRGauge } from './W07VaRGauge';
+export { W08CorrelationMatrix } from './W08CorrelationMatrix';
+export { W09AttributionChart } from './W09AttributionChart';
+export { W10MarketTicker } from './W10MarketTicker';
+export { W11DrawdownChart } from './W11DrawdownChart';
+export { W12ExposureTreemap } from './W12ExposureTreemap';

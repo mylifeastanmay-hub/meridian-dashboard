@@ -1,0 +1,7 @@
+/* Meridian Dashboard Custom Overrides */
+.react-grid-item.react-grid-placeholder {
+  background: var(--color-brand-blue) !important;
+  opacity: 0.2 !important;
+  border-radius: 12px !important;
+  border: 2px dashed var(--color-brand-blue) !important;
+}
